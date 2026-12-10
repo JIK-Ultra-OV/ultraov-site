@@ -1,5 +1,5 @@
 const DESCRIPTION = "Jouw reis. Het OV in detail.";
-const IMAGE = "https://ultraov.nl/assets/img/app-icon-256.png";
+const IMAGE = "https://www.ultraov.nl/assets/img/app-icon-256.png";
 
 /**
  * Rendered as plain <meta> tags (React hoists them into <head>) instead of through the

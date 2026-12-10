@@ -3,13 +3,26 @@
   "version": "1.0.0",
   "private": true,
   "description": "Public website and legal pages for Ultra OV NL",
-  "type": "module",
-  "main": "server.js",
   "scripts": {
-    "start": "node server.js",
-    "build:pages": "python3 tools/build.py"
+    "dev": "next dev",
+    "build": "next build",
+    "start": "node scripts/start.mjs",
+    "lint": "biome check",
+    "format": "biome format --write"
   },
   "engines": {
-    "node": ">=18"
+    "node": ">=20.9.0"
+  },
+  "dependencies": {
+    "next": "16.5.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.4.2",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "typescript": "^5"
   }
 }

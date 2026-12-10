@@ -39,7 +39,7 @@ Requires Node 20.9 or newer. `SERVER_PORT` (set by the hosting panel) takes prec
 
 ## Deploying
 
-Production runs on Vercel (project `ultraov-site`, Next.js preset, default settings). Deploy with `npx vercel@latest deploy --prod`, or connect the project to this repository (`npx vercel@latest git connect`, which needs the Vercel GitHub App on the organisation) so that every push to `main` deploys.
+Production runs on Vercel (project `ultraov-site`, Next.js preset, default settings). The project is connected to this repository through the Vercel GitHub App on the `JIK-Ultra-OV` organisation: every push to `main` deploys to production, and other branches and pull requests get preview deployments. `npx vercel@latest deploy --prod` still deploys a local checkout by hand.
 
 DNS is at Cloudflare:
 

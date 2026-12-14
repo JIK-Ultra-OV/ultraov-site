@@ -209,8 +209,8 @@ export default function SourcesPage() {
         </ul>
         <h2 id="reisadvies">Official travel advice</h2>
         <p>
-          Ultra OV NL can be wrong or out of date. Before an important trip,
-          check the official travel information.
+          Ultra OV NL shows the same live data that the operators and NS
+          publish. Their official travel information is here too.
         </p>
         <ul>
           <li>

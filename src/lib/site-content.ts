@@ -9,6 +9,7 @@ type SiteLink = {
 
 type Dictionary = {
   skipToContent: string;
+  homeHref: string;
   homeLabel: string;
   menuLabel: string;
   nav: SiteLink[];
@@ -21,12 +22,33 @@ type Dictionary = {
   disclaimer: string;
 };
 
+/** Every page with its Dutch and English address, for the language switch. */
+export const pagePairs: ReadonlyArray<{ nl: string; en: string }> = [
+  { nl: "/", en: "/en" },
+  { nl: "/plannen", en: "/en/plan" },
+  { nl: "/privacy", en: "/en/privacy" },
+  { nl: "/voorwaarden", en: "/en/terms" },
+  { nl: "/support", en: "/en/support" },
+  { nl: "/account-verwijderen", en: "/en/delete-account" },
+  { nl: "/bronnen", en: "/en/sources" },
+];
+
+/** The same page in the other language; the other homepage when there is no match. */
+export function counterpartPath(pathname: string, from: Locale): string {
+  const path = pathname.replace(/\/index\.html$/, "").replace(/\/+$/, "") || "/";
+  const pair = pagePairs.find((p) => p[from] === path);
+  if (pair) return from === "nl" ? pair.en : pair.nl;
+  return from === "nl" ? "/en" : "/";
+}
+
 export const dictionary: Record<Locale, Dictionary> = {
   nl: {
     skipToContent: "Naar de inhoud",
+    homeHref: "/",
     homeLabel: "Ultra OV NL, naar de startpagina",
     menuLabel: "Hoofdmenu",
     nav: [
+      { href: "/plannen", label: "Reisplanner" },
       { href: "/#functies", label: "Functies" },
       { href: "/#liefhebbers", label: "Voor OV-liefhebbers" },
       { href: "/#over", label: "Over het project" },
@@ -40,7 +62,7 @@ export const dictionary: Record<Locale, Dictionary> = {
       { href: "/voorwaarden", label: "Gebruiksvoorwaarden" },
       { href: "/account-verwijderen", label: "Account verwijderen" },
       { href: "/bronnen", label: "Bronnen" },
-      { href: "/en/privacy", label: "English", hrefLang: "en", lang: "en" },
+      { href: "/en", label: "English", hrefLang: "en", lang: "en" },
     ],
     sourcesHeading: "Databronnen",
     sourcesText:
@@ -51,13 +73,15 @@ export const dictionary: Record<Locale, Dictionary> = {
   },
   en: {
     skipToContent: "Skip to content",
+    homeHref: "/en",
     homeLabel: "Ultra OV NL, home",
     menuLabel: "Main menu",
     nav: [
-      { href: "/#functies", label: "Features" },
-      { href: "/en/privacy", label: "Privacy" },
-      { href: "/en/terms", label: "Terms" },
-      { href: "/en/support", label: "Support" },
+      { href: "/en/plan", label: "Journey planner" },
+      { href: "/en#features", label: "Features" },
+      { href: "/en#enthusiasts", label: "For enthusiasts" },
+      { href: "/en#about", label: "About the project" },
+      { href: "/en#faq", label: "FAQ" },
     ],
     tagline: "Your journey. Public transport in detail.",
     infoHeading: "Information",
@@ -67,7 +91,7 @@ export const dictionary: Record<Locale, Dictionary> = {
       { href: "/en/terms", label: "Terms of use" },
       { href: "/en/delete-account", label: "Delete your account" },
       { href: "/en/sources", label: "Sources" },
-      { href: "/privacy", label: "Nederlands", hrefLang: "nl", lang: "nl" },
+      { href: "/", label: "Nederlands", hrefLang: "nl", lang: "nl" },
     ],
     sourcesHeading: "Data sources",
     sourcesText:

@@ -214,8 +214,8 @@ export default function SourcesPage() {
         </ul>
         <h2 id="reisadvies">Officieel reisadvies</h2>
         <p>
-          Ultra OV NL kan fouten bevatten of achterlopen. Controleer voor een
-          belangrijke reis de officiële reisinformatie.
+          Ultra OV NL toont dezelfde live gegevens die de vervoerders en NS
+          publiceren. Hun officiële reisinformatie staat hier ook.
         </p>
         <ul>
           <li>

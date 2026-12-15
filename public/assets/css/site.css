@@ -727,6 +727,10 @@ section {
   flex: none;
 }
 
+.platforms .card p + p {
+  margin-top: 12px;
+}
+
 /* FAQ */
 .faq {
   max-width: 820px;

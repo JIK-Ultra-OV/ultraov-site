@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import { CardIcon } from "@/components/card-icon";
 import { OpenGraph } from "@/components/open-graph";
 
+const ANDROID_TEST_FORM = "https://forms.gle/QMiEMEkxHbZ9HE7t6";
+
 export const metadata: Metadata = {
   title: "Ultra OV NL · Jouw reis. Het OV in detail.",
   description:
@@ -26,11 +28,11 @@ export default function HomePage() {
               achter jouw rit. Ultra OV NL brengt reisinfo en OV-details samen.
             </p>
             <div className="cta-row">
-              <a className="btn btn-primary" href="#functies">
-                Ontdek de functies
+              <a className="btn btn-primary" href={ANDROID_TEST_FORM}>
+                Test de Android-app
               </a>{" "}
-              <a className="btn btn-ghost" href="#faq">
-                Veelgestelde vragen
+              <a className="btn btn-ghost" href="#functies">
+                Ontdek de functies
               </a>
             </div>
           </div>
@@ -275,6 +277,15 @@ export default function HomePage() {
                     Apple-apparaten. Downloadlinks verschijnen hier zodra de
                     apps beschikbaar zijn.
                   </p>
+                  <p>
+                    Heb je een Android-telefoon? Meld je aan als tester en
+                    probeer de app nu al.
+                  </p>
+                  <p>
+                    <a className="btn btn-primary" href={ANDROID_TEST_FORM}>
+                      Aanmelden als tester
+                    </a>
+                  </p>
                 </div>
               </div>
             </div>
@@ -329,6 +340,18 @@ export default function HomePage() {
               <p>
                 De apps zijn nog niet openbaar beschikbaar. Zodra ze in de
                 winkels staan, vind je de links op deze pagina.
+              </p>
+            </details>
+            <details>
+              <summary>Kan ik de Android-app nu al testen?</summary>
+              <p>
+                Ja. Vul het{" "}
+                <a href={ANDROID_TEST_FORM}>aanmeldformulier voor testers</a> in
+                met het Google-account dat je in de Play Store gebruikt. Je hebt
+                een telefoon met Android 8 of nieuwer nodig. We vragen je de app
+                minstens 14 dagen geïnstalleerd te houden en af en toe te
+                gebruiken. Zodra je toegang klaarstaat, krijg je een e-mail met
+                een link om mee te doen.
               </p>
             </details>
           </div>

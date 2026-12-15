@@ -12,7 +12,7 @@ export function SiteHeader({ locale }: { locale: Locale }) {
         <Link className="brand" href={t.homeHref} aria-label={t.homeLabel}>
           {/* biome-ignore lint/performance/noImgElement: keeps the original markup and avoids inline styles that the CSP would block */}
           <img
-            src="/assets/img/app-icon-256.png"
+            src="/assets/img/logo-256.png"
             alt=""
             width="36"
             height="36"

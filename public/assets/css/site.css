@@ -902,3 +902,41 @@ section {
 .lang-switch {
   font-size: 0.9rem;
 }
+/* Header: language switch (NL | EN) next to the menu */
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.lang-toggle {
+  display: inline-flex;
+  padding: 3px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface-2);
+}
+
+.lang-option {
+  display: inline-grid;
+  place-items: center;
+  min-width: 40px;
+  min-height: 32px;
+  padding: 0 10px;
+  border-radius: 999px;
+  color: var(--text-2);
+  font-size: 0.85rem;
+  font-weight: 750;
+  letter-spacing: 0.04em;
+  text-decoration: none;
+}
+
+.lang-option:hover {
+  color: var(--text);
+  background: var(--surface);
+}
+
+.lang-option.is-active {
+  background: var(--gold);
+  color: var(--navy);
+}

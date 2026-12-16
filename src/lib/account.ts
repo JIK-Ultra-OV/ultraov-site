@@ -1,7 +1,7 @@
 // Server-side helpers for the account pages. The browser talks only to this site; the session
 // token from the Ultra OV server lives in an httpOnly cookie and is never readable by scripts.
 import { createHash, randomBytes } from "node:crypto";
-import { cookies } from "next/headers";
+import { cookies, headers } from "next/headers";
 import { API_BASE } from "@/lib/planner";
 
 export const ACCOUNT_API = (
@@ -58,11 +58,22 @@ export async function accountApi(
   token?: string,
 ): Promise<{ status: number; data: Record<string, unknown> }> {
   try {
+    // With a shared key, the accounts API limits per visitor instead of per Vercel server.
+    const webKey = process.env.ULTRAOV_ACCOUNT_WEB_KEY;
+    const visitor = webKey
+      ? ((await headers()).get("x-forwarded-for") ?? "")
+          .split(",")[0]
+          .trim()
+          .slice(0, 64)
+      : "";
     const res = await fetch(`${ACCOUNT_API}/api/account${path}`, {
       method,
       headers: {
         Accept: "application/json",
         "User-Agent": "ultraov-site",
+        ...(webKey && visitor
+          ? { "X-UltraOV-Web-Key": webKey, "X-UltraOV-Client-IP": visitor }
+          : {}),
         ...(body === undefined ? {} : { "Content-Type": "application/json" }),
         ...(token ? { Authorization: `Bearer ${token}` } : {}),
       },

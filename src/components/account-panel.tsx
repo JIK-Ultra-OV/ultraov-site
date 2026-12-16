@@ -32,6 +32,10 @@ const TEXT = {
     otherEmail: "Ander e-mailadres",
     or: "of",
     discord: "Inloggen met Discord",
+    discordJoin:
+      "Met Discord word je ook lid van de Discord-server van Ultra OV NL.",
+    privacy: "Zie het privacybeleid.",
+    privacyHref: "/privacy#discord",
     signedInAs: "Ingelogd",
     noEmail: "Geen e-mailadres gekoppeld",
     methods: "Manieren om in te loggen",
@@ -92,6 +96,9 @@ const TEXT = {
     otherEmail: "Different email",
     or: "or",
     discord: "Sign in with Discord",
+    discordJoin: "With Discord you also join the Ultra OV NL Discord server.",
+    privacy: "See the privacy policy.",
+    privacyHref: "/en/privacy#discord",
     signedInAs: "Signed in",
     noEmail: "No email address linked",
     methods: "Ways to sign in",
@@ -236,6 +243,9 @@ export function AccountPanel({ locale }: { locale: Locale }) {
         >
           {t.discord}
         </button>
+        <p className="acc-muted acc-small">
+          {t.discordJoin} <a href={t.privacyHref}>{t.privacy}</a>
+        </p>
         {error && (
           <p className="acc-error" role="alert">
             {error}
@@ -302,6 +312,11 @@ export function AccountPanel({ locale }: { locale: Locale }) {
             </button>
           )}
         </div>
+        {!linked.has("discord") && (
+          <p className="acc-muted acc-small">
+            {t.discordJoin} <a href={t.privacyHref}>{t.privacy}</a>
+          </p>
+        )}
         {addingEmail && (
           <EmailCode
             t={t}

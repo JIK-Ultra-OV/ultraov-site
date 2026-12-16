@@ -147,3 +147,8 @@
   font-weight: 600;
   margin: 12px 0 0;
 }
+
+.acc-small {
+  font-size: 0.9rem;
+  margin: 8px 0 0;
+}

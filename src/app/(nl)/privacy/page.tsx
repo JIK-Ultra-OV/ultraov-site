@@ -14,7 +14,7 @@ export default function PrivacyPage() {
       <div className="wrap page-head">
         <h1>Privacybeleid</h1>
         <p>
-          {"Laatst bijgewerkt: 20 november 2026 · "}
+          {"Laatst bijgewerkt: 16 december 2026 · "}
           <Link
             className="lang-switch"
             href="/en/privacy"
@@ -58,26 +58,47 @@ export default function PrivacyPage() {
           aan, dan verwerken we:
         </p>
         <ul>
-          <li>je e-mailadres en, als je die opgeeft, een naam;</li>
           <li>
-            je inloggegevens: een versleuteld (gehasht) wachtwoord, of een
-            gebruikers-ID van de dienst waarmee je inlogt, zoals Google of
-            Apple;
+            je e-mailadres, als je inlogt met een code per mail (we bewaren geen
+            wachtwoorden);
           </li>
           <li>
-            de favorieten en instellingen die je laat synchroniseren tussen je
-            apparaten;
+            als je Discord koppelt: je Discord-gebruikers-ID en je Discord-naam;
+          </li>
+          <li>als je inlogt met Apple: een gebruikers-ID van Apple;</li>
+          <li>
+            de favorieten, eigen lijnkleuren, notities, instellingen en recente
+            plaatsen die je laat synchroniseren tussen je apparaten;
           </li>
           <li>
-            wanneer je account is aangemaakt en wanneer je voor het laatst hebt
-            ingelogd.
+            de apparaten waarop je bent ingelogd (een naam zoals
+            &quot;Website&quot; of je toesteltype) en wanneer je ze voor het
+            laatst hebt gebruikt;
           </li>
+          <li>wanneer je account is aangemaakt.</li>
         </ul>
         <p>
           {
-            "Log je in via een andere dienst, zoals Google of Apple, dan ontvangen we alleen de gegevens die je die dienst laat delen: meestal je e-mailadres, een gebruikers-ID en soms je naam. We bewaren je accountgegevens zolang je account bestaat. Je kunt je account op elk moment verwijderen: zie "
+            "Een inlogcode werkt 10 minuten en wordt daarna gewist. Een apparaat dat je 90 dagen niet gebruikt, wordt automatisch uitgelogd. We bewaren je accountgegevens zolang je account bestaat. Je kunt je gegevens downloaden en je account op elk moment verwijderen: zie "
           }
           <Link href="/account-verwijderen">Account verwijderen</Link>.
+        </p>
+        <h3 id="discord">Discord koppelen</h3>
+        <p>
+          Als je inlogt met Discord of Discord koppelt aan je account, geef je
+          toestemming om lid te worden van de Discord-server van Ultra OV NL.
+          Discord vraagt je hier zelf ook om (&quot;servers voor je
+          betreden&quot;). We gebruiken die toestemming alleen om je eenmalig
+          aan onze server toe te voegen, op het moment dat je koppelt. We
+          bewaren de toegangssleutel van Discord niet. Je kunt de server daarna
+          gewoon verlaten, en Discord ontkoppelen kan op je accountpagina.
+        </p>
+        <p>
+          Heb je een bevestigd e-mailadres en Discord allebei aan je account
+          gekoppeld, dan kan onze Discord-bot zien welk Discord-account bij dat
+          e-mailadres hoort. Dat gebruiken we alleen om bètatesters automatisch
+          de rol Bèta-tester te geven. De bot krijgt daarbij geen e-mailadressen
+          te zien, alleen een versleutelde (gehashte) vorm ervan.
         </p>
         <h3>Verzoeken aan onze server</h3>
         <p>

@@ -32,6 +32,7 @@ const TEXT = {
     otherEmail: "Ander e-mailadres",
     or: "of",
     discord: "Inloggen met Discord",
+    google: "Inloggen met Google",
     discordJoin:
       "Met Discord word je ook lid van de Discord-server van Ultra OV NL.",
     privacy: "Zie het privacybeleid.",
@@ -40,6 +41,7 @@ const TEXT = {
     noEmail: "Geen e-mailadres gekoppeld",
     methods: "Manieren om in te loggen",
     linkDiscord: "Koppel Discord",
+    linkGoogle: "Koppel Google",
     addEmail: "E-mailadres toevoegen",
     unlink: "Ontkoppelen",
     synced: "Gesynchroniseerd",
@@ -65,6 +67,7 @@ const TEXT = {
     cancel: "Annuleren",
     deleted: "Je account is verwijderd.",
     linkedDiscord: "Discord is gekoppeld.",
+    linkedGoogle: "Google is gekoppeld.",
     errors: {
       "wrong code": "Die code klopt niet.",
       "code expired, ask for a new one":
@@ -76,10 +79,12 @@ const TEXT = {
         "Dit is je enige manier om in te loggen.",
       "this email belongs to another account":
         "Dit e-mailadres hoort al bij een ander account.",
-      already_linked: "Dit Discord-account hoort al bij een ander account.",
-      cancelled: "Inloggen met Discord is geannuleerd.",
+      already_linked:
+        "Dit Discord- of Google-account hoort al bij een ander account.",
+      cancelled: "Inloggen is geannuleerd.",
       expired: "Inloggen duurde te lang. Probeer het opnieuw.",
       discord: "Discord gaf een fout. Probeer het opnieuw.",
+      google: "Google gaf een fout. Probeer het opnieuw.",
     } as Record<string, string>,
     genericError: "Er ging iets mis. Probeer het later opnieuw.",
   },
@@ -96,6 +101,7 @@ const TEXT = {
     otherEmail: "Different email",
     or: "or",
     discord: "Sign in with Discord",
+    google: "Sign in with Google",
     discordJoin: "With Discord you also join the Ultra OV NL Discord server.",
     privacy: "See the privacy policy.",
     privacyHref: "/en/privacy#discord",
@@ -103,6 +109,7 @@ const TEXT = {
     noEmail: "No email address linked",
     methods: "Ways to sign in",
     linkDiscord: "Link Discord",
+    linkGoogle: "Link Google",
     addEmail: "Add email address",
     unlink: "Unlink",
     synced: "Synced",
@@ -128,6 +135,7 @@ const TEXT = {
     cancel: "Cancel",
     deleted: "Your account has been deleted.",
     linkedDiscord: "Discord is linked.",
+    linkedGoogle: "Google is linked.",
     errors: {
       "wrong code": "That code isn't right.",
       "code expired, ask for a new one":
@@ -139,10 +147,11 @@ const TEXT = {
       "this email belongs to another account":
         "This email address already belongs to another account.",
       already_linked:
-        "This Discord account already belongs to another account.",
-      cancelled: "Discord sign-in was cancelled.",
+        "This Discord or Google account already belongs to another account.",
+      cancelled: "Sign-in was cancelled.",
       expired: "Sign-in took too long. Please try again.",
       discord: "Discord returned an error. Please try again.",
+      google: "Google returned an error. Please try again.",
     } as Record<string, string>,
     genericError: "Something went wrong. Please try again later.",
   },
@@ -151,6 +160,7 @@ const TEXT = {
 const PROVIDERS: Record<string, string> = {
   email: "E-mail",
   discord: "Discord",
+  google: "Google",
   apple: "Apple",
 };
 
@@ -202,14 +212,15 @@ export function AccountPanel({ locale }: { locale: Locale }) {
     const err = params.get("error");
     if (err) setError(t.errors[err] ?? t.genericError);
     if (params.get("linked") === "discord") setMessage(t.linkedDiscord);
+    if (params.get("linked") === "google") setMessage(t.linkedGoogle);
     if (err || params.has("linked"))
       window.history.replaceState(null, "", window.location.pathname);
     load();
   }, [load, t]);
 
-  async function discord(link: boolean) {
+  async function oauth(provider: "discord" | "google", link: boolean) {
     setError(null);
-    const r = await call("POST", "discord/start", { link, locale });
+    const r = await call("POST", `${provider}/start`, { link, locale });
     if (r.ok) window.location.assign(r.data.url);
     else fail(r.data);
   }
@@ -239,7 +250,14 @@ export function AccountPanel({ locale }: { locale: Locale }) {
         <button
           type="button"
           className="btn btn-ghost acc-wide"
-          onClick={() => discord(false)}
+          onClick={() => oauth("google", false)}
+        >
+          {t.google}
+        </button>
+        <button
+          type="button"
+          className="btn btn-ghost acc-wide"
+          onClick={() => oauth("discord", false)}
         >
           {t.discord}
         </button>
@@ -297,9 +315,18 @@ export function AccountPanel({ locale }: { locale: Locale }) {
             <button
               type="button"
               className="btn btn-ghost"
-              onClick={() => discord(true)}
+              onClick={() => oauth("discord", true)}
             >
               {t.linkDiscord}
+            </button>
+          )}
+          {!linked.has("google") && (
+            <button
+              type="button"
+              className="btn btn-ghost"
+              onClick={() => oauth("google", true)}
+            >
+              {t.linkGoogle}
             </button>
           )}
           {!linked.has("email") && !addingEmail && (

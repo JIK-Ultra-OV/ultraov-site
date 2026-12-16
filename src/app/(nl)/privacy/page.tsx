@@ -65,6 +65,10 @@ export default function PrivacyPage() {
           <li>
             als je Discord koppelt: je Discord-gebruikers-ID en je Discord-naam;
           </li>
+          <li>
+            als je inlogt met Google: je Google-gebruikers-ID en je naam (geen
+            e-mailadres);
+          </li>
           <li>als je inlogt met Apple: een gebruikers-ID van Apple;</li>
           <li>
             de favorieten, eigen lijnkleuren, notities, instellingen en recente

@@ -38,5 +38,6 @@ export async function GET(request: Request) {
   );
   if (r.status !== 200) return done("?error=expired");
   if (typeof r.data.token === "string") await setSession(r.data.token);
-  return done(r.data.linked ? "?linked=discord" : "");
+  const linked = r.data.linked === "google" ? "google" : "discord";
+  return done(r.data.linked ? `?linked=${linked}` : "");
 }

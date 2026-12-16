@@ -98,12 +98,12 @@ export async function POST(request: Request, ctx: Ctx) {
       r.status === 200 ? { linked: r.data.linked } : r.data,
     );
   }
-  if (path === "discord/start") {
+  if (path === "discord/start" || path === "google/start") {
     const link = body.link === true && !!token;
     const { verifier, challenge } = newVerifier();
     const r = await accountApi(
       "POST",
-      "/discord/start",
+      `/${path}`,
       { return: "web", challenge, device: "Website", link },
       link ? token : undefined,
     );

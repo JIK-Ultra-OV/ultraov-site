@@ -64,6 +64,10 @@ export default function PrivacyPage() {
           <li>
             if you connect Discord: your Discord user ID and Discord name;
           </li>
+          <li>
+            if you sign in with Google: your Google user ID and your name (no
+            email address);
+          </li>
           <li>if you sign in with Apple: a user ID from Apple;</li>
           <li>
             the favourites, own line colours, notes, settings and recent places

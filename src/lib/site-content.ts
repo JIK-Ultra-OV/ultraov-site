@@ -19,7 +19,6 @@ type Dictionary = {
   sourcesHeading: string;
   sourcesText: string;
   sourcesLink: SiteLink;
-  disclaimer: string;
 };
 
 /** Every page with its Dutch and English address, for the language switch. */
@@ -35,7 +34,8 @@ export const pagePairs: ReadonlyArray<{ nl: string; en: string }> = [
 
 /** The same page in the other language; the other homepage when there is no match. */
 export function counterpartPath(pathname: string, from: Locale): string {
-  const path = pathname.replace(/\/index\.html$/, "").replace(/\/+$/, "") || "/";
+  const path =
+    pathname.replace(/\/index\.html$/, "").replace(/\/+$/, "") || "/";
   const pair = pagePairs.find((p) => p[from] === path);
   if (pair) return from === "nl" ? pair.en : pair.nl;
   return from === "nl" ? "/en" : "/";
@@ -68,8 +68,6 @@ export const dictionary: Record<Locale, Dictionary> = {
     sourcesText:
       "Reisinformatie op basis van open OV-gegevens, waaronder NDOV Loket, OVapi en NS. Gegevens kunnen afwijken van de werkelijkheid.",
     sourcesLink: { href: "/bronnen", label: "Alle bronnen met links" },
-    disclaimer:
-      "Geen app van de overheid. Niet verbonden aan NS of andere vervoerders.",
   },
   en: {
     skipToContent: "Skip to content",
@@ -97,7 +95,5 @@ export const dictionary: Record<Locale, Dictionary> = {
     sourcesText:
       "Travel information based on open Dutch public transport data, including NDOV Loket, OVapi and NS. Data may differ from reality.",
     sourcesLink: { href: "/en/sources", label: "All sources with links" },
-    disclaimer:
-      "Not a government app. Not affiliated with NS or any other transport operator.",
   },
 };

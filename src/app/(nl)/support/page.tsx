@@ -51,8 +51,8 @@ export default function SupportPage() {
           indienen?
         </h3>
         <p>
-          Nee. Ultra OV NL is niet verbonden aan vervoerders. Voor tickets,
-          restitutie en klachten over een reis ga je naar de vervoerder zelf.
+          Nee. Voor tickets, restitutie en klachten over een reis ga je naar de
+          vervoerder zelf.
         </p>
         <h3>Waar zijn mijn favorieten gebleven?</h3>
         <p>

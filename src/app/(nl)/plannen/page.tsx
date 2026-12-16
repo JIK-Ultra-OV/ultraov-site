@@ -13,7 +13,11 @@ export default function PlannerPage() {
   return (
     <>
       <OpenGraph title={metadata.title} />
-      <link rel="stylesheet" href="/assets/css/planner.css" precedence="default" />
+      <link
+        rel="stylesheet"
+        href="/assets/css/planner.css"
+        precedence="default"
+      />
       <div className="wrap page-head">
         <h1>Reisplanner</h1>
         <p>
@@ -30,9 +34,8 @@ export default function PlannerPage() {
       </div>
       <div className="wrap pl-disclaimer">
         <p className="notice">
-          <strong>Geen app van de overheid.</strong>
           {
-            " Ultra OV NL is onafhankelijk en niet verbonden aan de overheid, NS of een vervoerder. De reisinformatie komt uit openbare open data, onder andere van NDOV Loket en OVapi. "
+            "De reisinformatie komt uit openbare open data, onder andere van NDOV Loket en OVapi. "
           }
           <Link href="/bronnen">Alle bronnen met links</Link>
         </p>

@@ -68,12 +68,12 @@ export default function TermsPage() {
           For important journeys, also check with the operator and follow the
           information at stations and stops.
         </p>
-        <h2 id="operators">3. Not affiliated with operators</h2>
+        <h2 id="operators">3. Independent project</h2>
         <p>
           Ultra OV NL is an independent project. It is not affiliated with,
-          sponsored by or endorsed by NS or any other transport operator.
-          Operator names, line colours and logos belong to their owners and are
-          only used to make information recognisable.
+          sponsored by or endorsed by the government, NS or any other transport
+          operator. Operator names, line colours and logos belong to their
+          owners and are only used to make information recognisable.
         </p>
         <h2 id="account">4. Account (optional)</h2>
         <p>

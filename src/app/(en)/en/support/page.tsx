@@ -45,9 +45,8 @@ export default function SupportPage() {
           app?
         </h3>
         <p>
-          No. Ultra OV NL is not affiliated with any transport operator. For
-          tickets, refunds and complaints about a journey, contact the operator
-          directly.
+          No. For tickets, refunds and complaints about a journey, contact the
+          operator directly.
         </p>
         <h3>Where did my favourites go?</h3>
         <p>

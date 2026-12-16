@@ -48,7 +48,6 @@ export function SiteFooter({ locale }: { locale: Locale }) {
         </div>
         <div className="footer-bottom">
           <span>© 2026 Ultra OV NL</span>
-          <span>{t.disclaimer}</span>
         </div>
       </div>
     </footer>

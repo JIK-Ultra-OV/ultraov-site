@@ -66,12 +66,12 @@ export default function TermsPage() {
           Controleer belangrijke reizen ook bij de vervoerder en houd rekening
           met de informatie op stations en haltes.
         </p>
-        <h2 id="vervoerders">3. Geen verbinding met vervoerders</h2>
+        <h2 id="vervoerders">3. Onafhankelijk project</h2>
         <p>
           Ultra OV NL is een onafhankelijk project. Het is niet verbonden aan,
-          gesponsord door of goedgekeurd door NS of een andere vervoerder.
-          Namen, lijnkleuren en logo's van vervoerders zijn van hun eigenaren en
-          worden alleen gebruikt om informatie herkenbaar te maken.
+          gesponsord door of goedgekeurd door de overheid, NS of een andere
+          vervoerder. Namen, lijnkleuren en logo's van vervoerders zijn van hun
+          eigenaren en worden alleen gebruikt om informatie herkenbaar te maken.
         </p>
         <h2 id="account">4. Account (optioneel)</h2>
         <p>

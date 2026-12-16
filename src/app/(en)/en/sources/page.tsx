@@ -24,14 +24,6 @@ export default function SourcesPage() {
         </p>
       </div>
       <div className="wrap prose">
-        <h2 id="disclaimer">Not a government app</h2>
-        <p>
-          Ultra OV NL is an independent app. It is not made by, affiliated with
-          or endorsed by the Dutch government, any ministry, province or
-          transport authority, NS or any transport operator. The information
-          comes from public open data; the original sources are listed below.
-          Data may differ from reality.
-        </p>
         <h2 id="officieel">Official public transport data (government)</h2>
         <p>
           The Dutch public transport authorities publish their timetable and

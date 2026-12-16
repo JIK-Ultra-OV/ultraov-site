@@ -29,14 +29,6 @@ export default function SourcesPage() {
         </p>
       </div>
       <div className="wrap prose">
-        <h2 id="disclaimer">Geen app van de overheid</h2>
-        <p>
-          Ultra OV NL is een onafhankelijke app. De app is niet gemaakt door,
-          verbonden aan of goedgekeurd door de Nederlandse overheid, een
-          ministerie, provincie of ov-autoriteit, NS of een vervoerder. De
-          informatie komt uit openbare open data; de originele bronnen staan
-          hieronder. Gegevens kunnen afwijken van de werkelijkheid.
-        </p>
         <h2 id="officieel">Officiële ov-gegevens (overheid)</h2>
         <p>
           De Nederlandse ov-autoriteiten maken hun dienstregeling en live

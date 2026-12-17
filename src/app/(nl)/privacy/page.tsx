@@ -13,17 +13,7 @@ export default function PrivacyPage() {
       <OpenGraph title={metadata.title} />
       <div className="wrap page-head">
         <h1>Privacybeleid</h1>
-        <p>
-          {"Laatst bijgewerkt: 16 december 2026 · "}
-          <Link
-            className="lang-switch"
-            href="/en/privacy"
-            hrefLang="en"
-            lang="en"
-          >
-            Read in English
-          </Link>
-        </p>
+        <p>{"Laatst bijgewerkt: 16 december 2026"}</p>
       </div>
       <div className="wrap prose">
         <p className="notice">

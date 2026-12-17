@@ -14,17 +14,7 @@ export default function SupportPage() {
       <OpenGraph title={metadata.title} />
       <div className="wrap page-head">
         <h1>Support en contact</h1>
-        <p>
-          {"Hulp nodig, een fout gevonden of een idee? "}
-          <Link
-            className="lang-switch"
-            href="/en/support"
-            hrefLang="en"
-            lang="en"
-          >
-            Read in English
-          </Link>
-        </p>
+        <p>{"Hulp nodig, een fout gevonden of een idee?"}</p>
       </div>
       <div className="wrap prose">
         <h2 id="contact">Contact</h2>

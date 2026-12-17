@@ -13,17 +13,7 @@ export default function TermsPage() {
       <OpenGraph title={metadata.title} />
       <div className="wrap page-head">
         <h1>Gebruiksvoorwaarden</h1>
-        <p>
-          {"Laatst bijgewerkt: 20 november 2026 · "}
-          <Link
-            className="lang-switch"
-            href="/en/terms"
-            hrefLang="en"
-            lang="en"
-          >
-            Read in English
-          </Link>
-        </p>
+        <p>{"Laatst bijgewerkt: 20 november 2026"}</p>
       </div>
       <div className="wrap prose">
         <p>

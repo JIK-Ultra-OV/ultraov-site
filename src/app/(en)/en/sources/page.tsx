@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { OpenGraph } from "@/components/open-graph";
 import { pageMetadata } from "@/lib/metadata";
 
@@ -16,11 +15,8 @@ export default function SourcesPage() {
         <h1>Sources</h1>
         <p>
           {
-            "Where the information in Ultra OV NL comes from, with a link to every original source. "
+            "Where the information in Ultra OV NL comes from, with a link to every original source."
           }
-          <Link className="lang-switch" href="/bronnen" hrefLang="nl" lang="nl">
-            Lees in het Nederlands
-          </Link>
         </p>
       </div>
       <div className="wrap prose">

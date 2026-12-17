@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { AccountPanel } from "@/components/account-panel";
 import { OpenGraph } from "@/components/open-graph";
 import { pageMetadata } from "@/lib/metadata";
@@ -20,12 +19,7 @@ export default function AccountPageEn() {
       />
       <div className="wrap page-head">
         <h1>Account</h1>
-        <p>
-          {"An account is optional. Everything works without one. "}
-          <Link className="lang-switch" href="/account" hrefLang="nl" lang="nl">
-            Lees in het Nederlands
-          </Link>
-        </p>
+        <p>{"An account is optional. Everything works without one."}</p>
       </div>
       <div className="wrap acc-wrap">
         <AccountPanel locale="en" />

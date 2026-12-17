@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { OpenGraph } from "@/components/open-graph";
 import { pageMetadata } from "@/lib/metadata";
 
@@ -16,16 +15,8 @@ export default function AccountPage() {
         <h1>Account verwijderen</h1>
         <p>
           {
-            "Zo verwijder je je Ultra OV NL-account en de gegevens die erbij horen. "
+            "Zo verwijder je je Ultra OV NL-account en de gegevens die erbij horen."
           }
-          <Link
-            className="lang-switch"
-            href="/en/delete-account"
-            hrefLang="en"
-            lang="en"
-          >
-            Read in English
-          </Link>
         </p>
       </div>
       <div className="wrap prose">

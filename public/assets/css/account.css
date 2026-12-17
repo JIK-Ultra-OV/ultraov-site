@@ -1,0 +1,158 @@
+/* Account page (/account, /en/account) */
+.wrap.acc-wrap {
+  margin-bottom: 72px;
+}
+
+.acc-grid {
+  display: grid;
+  gap: 20px;
+}
+
+.acc-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 24px;
+}
+
+.acc-card h2 {
+  margin: 0 0 12px;
+  font-size: 1.2rem;
+}
+
+.acc-card h3 {
+  margin: 20px 0 8px;
+  font-size: 1rem;
+}
+
+.acc-big {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.acc-muted {
+  color: var(--text-2);
+}
+
+.acc-form {
+  display: grid;
+  gap: 12px;
+  margin: 16px 0 0;
+}
+
+.acc-form label {
+  display: grid;
+  gap: 6px;
+  font-weight: 600;
+}
+
+.acc-form input {
+  min-height: 48px;
+  padding: 10px 14px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--bg);
+  color: var(--text);
+  font: inherit;
+}
+
+.acc-form input:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 1px;
+}
+
+.acc-or {
+  text-align: center;
+  color: var(--text-2);
+  margin: 16px 0;
+}
+
+.acc-wide {
+  width: 100%;
+  background: transparent;
+  cursor: pointer;
+}
+
+.acc-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.acc-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+  border-top: 1px solid var(--border);
+  overflow-wrap: anywhere;
+}
+
+.acc-list li:first-child {
+  border-top: 0;
+}
+
+.acc-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  margin-top: 16px;
+}
+
+.acc-actions .btn,
+.acc-form .btn {
+  cursor: pointer;
+  background-clip: padding-box;
+}
+
+.acc-actions .btn-ghost {
+  background: transparent;
+}
+
+.acc-link,
+.acc-danger {
+  background: none;
+  border: 0;
+  padding: 4px 0;
+  font: inherit;
+  font-weight: 600;
+  color: var(--link);
+  cursor: pointer;
+  text-decoration: underline;
+  white-space: nowrap;
+}
+
+.acc-danger {
+  margin-top: 20px;
+  color: var(--late);
+}
+
+.acc-danger-btn {
+  background: var(--late);
+  color: #fff;
+  cursor: pointer;
+}
+
+.acc-confirm {
+  margin-top: 20px;
+}
+
+.acc-error {
+  color: var(--late);
+  font-weight: 600;
+  margin: 12px 0 0;
+}
+
+.acc-small {
+  font-size: 0.9rem;
+  margin: 8px 0 0;
+}
+
+.acc-wide + .acc-wide {
+  margin-top: 10px;
+}

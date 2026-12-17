@@ -13,7 +13,7 @@ export default function PrivacyPage() {
       <OpenGraph title={metadata.title} />
       <div className="wrap page-head">
         <h1>Privacy policy</h1>
-        <p>{"Last updated: 20 November 2026"}</p>
+        <p>{"Last updated: 16 December 2026"}</p>
       </div>
       <div className="wrap prose">
         <p className="notice">
@@ -52,22 +52,51 @@ export default function PrivacyPage() {
           process:
         </p>
         <ul>
-          <li>your email address and, if you provide one, a name;</li>
           <li>
-            your sign-in details: a hashed password, or a user ID from the
-            service you sign in with, such as Google or Apple;
+            your email address, if you sign in with an emailed code (we store no
+            passwords);
           </li>
           <li>
-            the favourites and settings you choose to sync between your devices;
+            if you connect Discord: your Discord user ID and Discord name;
           </li>
-          <li>when your account was created and when you last signed in.</li>
+          <li>
+            if you sign in with Google: your Google user ID and your name (no
+            email address);
+          </li>
+          <li>if you sign in with Apple: a user ID from Apple;</li>
+          <li>
+            the favourites, own line colours, notes, settings and recent places
+            you choose to sync between your devices;
+          </li>
+          <li>
+            the devices you are signed in on (a name such as &quot;Website&quot;
+            or your device type) and when you last used them;
+          </li>
+          <li>when your account was created.</li>
         </ul>
         <p>
-          If you sign in with another service, such as Google or Apple, we only
-          receive what you allow that service to share: usually your email
-          address, a user ID and sometimes your name. We keep your account data
-          for as long as your account exists. You can delete your account at any
-          time: see <Link href="/en/delete-account">Delete your account</Link>.
+          A sign-in code works for 10 minutes and is then deleted. A device you
+          have not used for 90 days is signed out automatically. We keep your
+          account data for as long as your account exists. You can download your
+          data and delete your account at any time: see{" "}
+          <Link href="/en/delete-account">Delete your account</Link>.
+        </p>
+        <h3 id="discord">Connecting Discord</h3>
+        <p>
+          When you sign in with Discord or connect Discord to your account, you
+          consent to joining the Ultra OV NL Discord server. Discord asks you
+          for this itself as well (&quot;join servers for you&quot;). We use
+          that permission only to add you to our server once, at the moment you
+          connect. We do not keep Discord&apos;s access token. You can leave the
+          server at any time, and you can disconnect Discord on your account
+          page.
+        </p>
+        <p>
+          If your account has both a confirmed email address and Discord
+          connected, our Discord bot can see which Discord account belongs to
+          that email address. We use this only to give beta testers the
+          Bèta-tester role automatically. The bot never sees email addresses,
+          only a hashed form of them.
         </p>
         <h3>Requests to our server</h3>
         <p>

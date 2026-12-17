@@ -30,6 +30,7 @@ export const pagePairs: ReadonlyArray<{ nl: string; en: string }> = [
   { nl: "/support", en: "/en/support" },
   { nl: "/account-verwijderen", en: "/en/delete-account" },
   { nl: "/bronnen", en: "/en/sources" },
+  { nl: "/account", en: "/en/account" },
 ];
 
 /** The same page in the other language; the other homepage when there is no match. */

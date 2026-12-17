@@ -899,9 +899,6 @@ section {
   margin: 0 0 24px;
 }
 
-.lang-switch {
-  font-size: 0.9rem;
-}
 /* Header: language switch (NL | EN) next to the menu */
 .header-actions {
   display: flex;

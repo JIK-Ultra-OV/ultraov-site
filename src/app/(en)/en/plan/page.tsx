@@ -22,11 +22,8 @@ export default function PlannerPage() {
         <h1>Journey planner</h1>
         <p>
           {
-            "Plan your journey by train, bus, tram, metro and ferry, with live delays where they are known. "
+            "Plan your journey by train, bus, tram, metro and ferry, with live delays where they are known."
           }
-          <Link className="lang-switch" href="/plannen" hrefLang="nl" lang="nl">
-            Lees in het Nederlands
-          </Link>
         </p>
       </div>
       <div className="wrap pl-wrap">

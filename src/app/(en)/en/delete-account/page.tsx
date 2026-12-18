@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { OpenGraph } from "@/components/open-graph";
 import { pageMetadata } from "@/lib/metadata";
 
@@ -37,9 +38,30 @@ export default function DeleteAccountPage() {
             Confirm. Your account is deleted immediately and you are signed out.
           </li>
         </ol>
-        <h2 id="by-email">Without the app</h2>
+        <h2 id="on-the-website">On the website</h2>
+        <ol>
+          <li>
+            {"Go to "}
+            <Link href="/en/account">ultraov.nl/en/account</Link>
+            {
+              " and sign in the same way as in the app (email code, Google or Discord)."
+            }
+          </li>
+          <li>
+            Click <strong>Delete account</strong>.
+          </li>
+          <li>
+            Confirm with <strong>Yes, delete my account</strong>. Your account
+            is deleted immediately and you are signed out on all your devices.
+          </li>
+        </ol>
         <p>
-          {"Can't use the app anymore? Email "}
+          Only signed in with Apple? That doesn't work on the website, so delete
+          your account in the app or by email instead.
+        </p>
+        <h2 id="by-email">By email</h2>
+        <p>
+          {"Can't sign in anymore? Email "}
           <a href="mailto:support@ultraov.nl?subject=Delete%20account">
             support@ultraov.nl
           </a>

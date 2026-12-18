@@ -13,7 +13,7 @@ export default function PrivacyPage() {
       <OpenGraph title={metadata.title} />
       <div className="wrap page-head">
         <h1>Privacybeleid</h1>
-        <p>{"Laatst bijgewerkt: 16 december 2026"}</p>
+        <p>{"Laatst bijgewerkt: 18 december 2026"}</p>
       </div>
       <div className="wrap prose">
         <p className="notice">
@@ -56,8 +56,9 @@ export default function PrivacyPage() {
             als je Discord koppelt: je Discord-gebruikers-ID en je Discord-naam;
           </li>
           <li>
-            als je inlogt met Google: je Google-gebruikers-ID en je naam (geen
-            e-mailadres);
+            als je inlogt met Google: je Google-gebruikers-ID, je naam en een
+            versleutelde (gehashte) vorm van je door Google bevestigde
+            e-mailadres (niet het e-mailadres zelf);
           </li>
           <li>als je inlogt met Apple: een gebruikers-ID van Apple;</li>
           <li>
@@ -88,11 +89,12 @@ export default function PrivacyPage() {
           gewoon verlaten, en Discord ontkoppelen kan op je accountpagina.
         </p>
         <p>
-          Heb je een bevestigd e-mailadres en Discord allebei aan je account
-          gekoppeld, dan kan onze Discord-bot zien welk Discord-account bij dat
-          e-mailadres hoort. Dat gebruiken we alleen om bètatesters automatisch
-          de rol Bèta-tester te geven. De bot krijgt daarbij geen e-mailadressen
-          te zien, alleen een versleutelde (gehashte) vorm ervan.
+          Heb je een bevestigd e-mailadres (via een e-mailcode of via Google) en
+          Discord allebei aan je account gekoppeld, dan kan onze Discord-bot
+          zien welk Discord-account bij dat e-mailadres hoort. Dat gebruiken we
+          alleen om bètatesters automatisch de rol Bèta-tester te geven. De bot
+          krijgt daarbij geen e-mailadressen te zien, alleen een versleutelde
+          (gehashte) vorm ervan.
         </p>
         <h3>Verzoeken aan onze server</h3>
         <p>

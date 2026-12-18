@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { OpenGraph } from "@/components/open-graph";
 import { pageMetadata } from "@/lib/metadata";
 
@@ -38,9 +39,30 @@ export default function AccountPage() {
             Bevestig. Je account wordt direct verwijderd en je wordt uitgelogd.
           </li>
         </ol>
-        <h2 id="per-mail">Zonder de app</h2>
+        <h2 id="op-de-website">Op de website</h2>
+        <ol>
+          <li>
+            {"Ga naar "}
+            <Link href="/account">ultraov.nl/account</Link>
+            {
+              " en log in op dezelfde manier als in de app (e-mailcode, Google of Discord)."
+            }
+          </li>
+          <li>
+            Klik op <strong>Account verwijderen</strong>.
+          </li>
+          <li>
+            Bevestig met <strong>Ja, verwijder mijn account</strong>. Je account
+            wordt direct verwijderd en je wordt op al je apparaten uitgelogd.
+          </li>
+        </ol>
         <p>
-          {"Kun je de app niet meer gebruiken? Stuur dan een mail naar "}
+          Heb je alleen met Apple ingelogd? Dat kan niet op de website:
+          verwijder je account dan in de app of per e-mail.
+        </p>
+        <h2 id="per-mail">Per e-mail</h2>
+        <p>
+          {"Lukt inloggen niet meer? Stuur dan een mail naar "}
           <a href="mailto:support@ultraov.nl?subject=Account%20verwijderen">
             support@ultraov.nl
           </a>

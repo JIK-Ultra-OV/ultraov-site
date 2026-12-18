@@ -13,7 +13,7 @@ export default function PrivacyPage() {
       <OpenGraph title={metadata.title} />
       <div className="wrap page-head">
         <h1>Privacy policy</h1>
-        <p>{"Last updated: 16 December 2026"}</p>
+        <p>{"Last updated: 18 December 2026"}</p>
       </div>
       <div className="wrap prose">
         <p className="notice">
@@ -60,8 +60,9 @@ export default function PrivacyPage() {
             if you connect Discord: your Discord user ID and Discord name;
           </li>
           <li>
-            if you sign in with Google: your Google user ID and your name (no
-            email address);
+            if you sign in with Google: your Google user ID, your name and a
+            hashed form of the email address Google has verified (not the
+            address itself);
           </li>
           <li>if you sign in with Apple: a user ID from Apple;</li>
           <li>
@@ -92,11 +93,11 @@ export default function PrivacyPage() {
           page.
         </p>
         <p>
-          If your account has both a confirmed email address and Discord
-          connected, our Discord bot can see which Discord account belongs to
-          that email address. We use this only to give beta testers the
-          Bèta-tester role automatically. The bot never sees email addresses,
-          only a hashed form of them.
+          If your account has both a confirmed email address (through an email
+          code or through Google) and Discord connected, our Discord bot can see
+          which Discord account belongs to that email address. We use this only
+          to give beta testers the Bèta-tester role automatically. The bot never
+          sees email addresses, only a hashed form of them.
         </p>
         <h3>Requests to our server</h3>
         <p>
